@@ -1,2 +1,36 @@
+# Environment variables
 online/backend/.env
-online/backend/.env.example
+.env
+.env.local
+
+# Dependencies
+online/node_modules
+online/backend/node_modules
+node_modules
+
+# Build output
+online/dist
+online/dist-ssr
+dist
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Local development
+*.local
